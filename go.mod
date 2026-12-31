@@ -1,6 +1,6 @@
 module github.com/Xanonymous-GitHub/gumtree-go
 
-go 1.22.5
+go 1.25.0
 
 require (
 	github.com/cespare/xxhash/v2 v2.3.0
@@ -10,4 +10,4 @@ require (
 	golang.org/x/exp v0.0.0-20240613232115-7f521ea00fb8
 )
 
-require golang.org/x/text v0.16.0 // indirect
+require golang.org/x/text v0.39.0 // indirect
